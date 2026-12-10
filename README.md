@@ -1,4 +1,5 @@
 # node-mysql-kit
+<<<<<<< HEAD
 
 Starter kit backend REST API ringan berbasis **Node.js + Express + Sequelize (MySQL)** yang dirancang agar mudah dipahami oleh developer pemula maupun yang ingin membuat service baru dengan cepat.
 
@@ -178,3 +179,6 @@ Untuk menambah resource baru (misalnya `orders` atau `categories`), ikuti 4 lang
 2. Buat file controller di `src/controllers/order.controller.js`.
 3. Buat file route di `src/routes/order.routes.js`.
 4. Daftarkan route tersebut di `src/routes/index.js`.
+=======
+Lightweight Node.js, Express, and Sequelize (MySQL) starter template for rapid backend services.
+>>>>>>> a27628c94fdabd2c31cac4549c8c1ceb539561d8
