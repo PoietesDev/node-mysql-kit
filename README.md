@@ -1,5 +1,4 @@
 # node-mysql-kit
-<<<<<<< HEAD
 
 Starter kit backend REST API ringan berbasis **Node.js + Express + Sequelize (MySQL)** yang dirancang agar mudah dipahami oleh developer pemula maupun yang ingin membuat service baru dengan cepat.
 
