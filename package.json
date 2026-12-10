@@ -1,0 +1,27 @@
+{
+  "name": "node-mysql-kit",
+  "version": "1.0.0",
+  "description": "Lightweight Node.js, Express, and Sequelize (MySQL) starter template for rapid backend APIs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "sequelize",
+    "mysql",
+    "starter-kit",
+    "tulungagung-dev"
+  ],
+  "author": "Chevy Tafsir Alamsyach (PoietesDev)",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "mysql2": "^3.11.4",
+    "sequelize": "^6.37.5"
+  }
+}
