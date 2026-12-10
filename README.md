@@ -180,4 +180,4 @@ Untuk menambah resource baru (misalnya `orders` atau `categories`), ikuti 4 lang
 4. Daftarkan route tersebut di `src/routes/index.js`.
 =======
 Lightweight Node.js, Express, and Sequelize (MySQL) starter template for rapid backend services.
->>>>>>> a27628c94fdabd2c31cac4549c8c1ceb539561d8
+
